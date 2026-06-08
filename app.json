@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "EAS-Demo",
+    "name": "EASDemo",
     "slug": "EAS-Demo",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -46,6 +46,12 @@
       "eas": {
         "projectId": "a318bc6c-8580-44a9-bb65-02894ffa62aa"
       }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/a318bc6c-8580-44a9-bb65-02894ffa62aa"
     }
   }
 }
